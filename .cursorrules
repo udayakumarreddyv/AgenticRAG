@@ -1,0 +1,102 @@
+# AI-Powered Knowledge Assistant with Agentic RAG - Cursor Rules
+
+## Project Overview
+This is an enterprise-ready AI Knowledge Assistant that combines RAG (Retrieval-Augmented Generation) with agentic reasoning to provide intelligent document search and analysis capabilities.
+
+## Tech Stack
+- **Frontend**: React.js with TypeScript, Material-UI, WebSocket for real-time streaming
+- **Backend**: Spring Boot with Java 17, Spring Security, Spring Data JPA
+- **Database**: PostgreSQL with pgvector extension for vector storage
+- **AI/ML**: OpenAI API, LangChain4j for agentic workflows
+- **Document Processing**: Apache Tika for document parsing
+- **Authentication**: JWT tokens with role-based access control
+
+## Code Style & Standards
+
+### Java/Spring Boot
+- Use Java 17+ features (records, switch expressions, text blocks)
+- Follow Spring Boot best practices and conventions
+- Use Lombok for reducing boilerplate code
+- Implement proper exception handling with custom exceptions
+- Use DTOs for API communication
+- Follow RESTful API design principles
+- Use Spring Security for authentication and authorization
+
+### React/TypeScript
+- Use functional components with hooks
+- Implement proper TypeScript interfaces and types
+- Use Material-UI components for consistent design
+- Implement proper error boundaries and loading states
+- Use React Query for API state management
+- Follow component composition patterns
+
+### Database
+- Use JPA entities with proper relationships
+- Implement database migrations with Flyway
+- Use proper indexing for vector similarity search
+- Follow database normalization principles
+
+## Architecture Patterns
+- **Backend**: Layered architecture (Controller -> Service -> Repository)
+- **Frontend**: Component-based architecture with custom hooks
+- **AI Pipeline**: Chain of Responsibility pattern for agent workflows
+- **Document Processing**: Pipeline pattern for document ingestion
+
+## File Organization
+```
+backend/
+├── src/main/java/com/agenticrag/
+│   ├── controller/     # REST controllers
+│   ├── service/        # Business logic
+│   ├── repository/     # Data access layer
+│   ├── entity/         # JPA entities
+│   ├── dto/           # Data transfer objects
+│   ├── config/        # Configuration classes
+│   ├── security/      # Security configuration
+│   ├── agent/         # AI agent implementations
+│   └── util/          # Utility classes
+frontend/
+├── src/
+│   ├── components/    # Reusable UI components
+│   ├── pages/         # Page components
+│   ├── hooks/         # Custom React hooks
+│   ├── services/      # API service layer
+│   ├── types/         # TypeScript type definitions
+│   └── utils/         # Utility functions
+```
+
+## Key Features to Implement
+1. **Document Upload & Processing**: Support PDF, Word, text files
+2. **Vector Search**: Semantic search using embeddings
+3. **Agentic RAG**: Multi-step reasoning and action execution
+4. **Real-time Chat**: WebSocket-based streaming responses
+5. **User Management**: Authentication and role-based access
+6. **Smart Actions**: Document summarization, data extraction, ticket generation
+
+## Testing Strategy
+- Unit tests for business logic
+- Integration tests for API endpoints
+- Component tests for React components
+- End-to-end tests for critical user flows
+
+## Security Considerations
+- Input validation and sanitization
+- SQL injection prevention
+- XSS protection
+- Rate limiting for API endpoints
+- Secure file upload handling
+- JWT token management
+
+## Performance Optimization
+- Implement caching for frequently accessed data
+- Use database connection pooling
+- Optimize vector similarity search queries
+- Implement pagination for large result sets
+- Use React.memo for component optimization
+
+## Documentation Requirements
+- API documentation with OpenAPI/Swagger
+- Component documentation with JSDoc
+- Database schema documentation
+- Deployment and setup instructions
+
