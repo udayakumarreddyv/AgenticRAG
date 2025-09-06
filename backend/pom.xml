@@ -68,10 +68,6 @@
             <artifactId>flyway-core</artifactId>
         </dependency>
         
-        <dependency>
-            <groupId>org.flywaydb</groupId>
-            <artifactId>flyway-database-postgresql</artifactId>
-        </dependency>
 
         <!-- LangChain4j for AI -->
         <dependency>
@@ -86,11 +82,6 @@
             <version>${langchain4j.version}</version>
         </dependency>
         
-        <dependency>
-            <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-document-parser-apache-tika</artifactId>
-            <version>${langchain4j.version}</version>
-        </dependency>
 
         <!-- Document Processing -->
         <dependency>
